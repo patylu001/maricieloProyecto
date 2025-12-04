@@ -1,0 +1,6 @@
+altair<5
+pandas
+streamlit
+plotly
+openpyxl
+pydeck
